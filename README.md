@@ -248,27 +248,6 @@ SELECT * FROM USERS;
 Data stored successfully in database.
 
 ---
-
-# Project Screenshots
-
-## Registration Form
-
-![Registration Form](img/rf.png)
-
----
-
-## Form Submission Success
-
-![Submission Success](img/responce.png)
-
----
-
-## Database Records
-![database Record](img/db.png)
-
-
-![Database Records](screenshots/database-records.png)
-
 ---
 
 ## AWS EC2 Dashboard
